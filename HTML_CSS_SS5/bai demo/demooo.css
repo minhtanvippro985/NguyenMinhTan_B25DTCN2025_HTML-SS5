@@ -1,0 +1,116 @@
+
+/* ten the */
+h1 {
+    color: yellow;
+    background-color: chocolate;
+}
+
+/* tat ca */
+*{
+
+} 
+
+/* chon theo id */
+#yesasdasd{
+    color: chocolate;
+}
+/*chon theo class */
+.phophuong{
+    color :crimson
+}
+
+ul {
+  list-style-type: none; 
+  list-style-image: url('your-icon.png');
+}
+
+
+/*animation*/
+a:hover{
+
+    color: rgb(255, 0, 0);
+
+}
+a:active{
+
+    color: rgb(200, 255, 0);
+ 
+
+}
+
+li:hover {
+    color: brown;
+    font-size: 50px;
+}
+
+li:active {
+    color: blue;
+}
+
+/*Chon theo attribute*/
+/* a[href] {
+    background-color: rgb(156, 224, 202);
+} */
+
+a[href ="google.com"] {
+    background-color: rgba(129, 180, 34, 0.527);
+}
+
+
+/* Color attri */
+
+.color-attri {
+    color :rgb(146, 75, 212);
+    background-color: #ff7f50;
+}
+
+
+
+
+/* Font */
+
+.font-attr {
+    font-size: ;
+    font-family: ;
+    font-weight: ;
+}
+
+
+/* text âtt */
+.textattr{
+    text-align: ;
+    line-height: ;
+    letter-spacing: ;
+}
+
+
+
+ul~li{
+
+}
+
+ul li{
+
+}
+
+
+ul + li {
+
+}
+
+ul>li {
+    background-color: blueviolet;
+}
+
+ul li {
+    background-color: aquamarine;
+
+}
+
+
+table , td {
+    border: 1px solid blue;
+    border-collapse: collapse;
+    width: 50rem;
+    height 
+}

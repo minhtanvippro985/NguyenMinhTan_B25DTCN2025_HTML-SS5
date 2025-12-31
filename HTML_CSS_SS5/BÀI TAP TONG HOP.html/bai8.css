@@ -1,0 +1,39 @@
+.center {
+    text-align: center;
+    color: aliceblue;
+}
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.headers{
+    background-color: rgb(39, 158, 255);
+}
+
+.texter_tilte {
+    color: rgb(85, 82, 240);
+
+}
+
+li::marker {
+  content: "🦷"; 
+ 
+}
+
+a[href ="1"]{
+     text-decoration: none;
+     color: black;
+}
+
+a[href ="1"]:hover{
+    color: rgba(255, 8, 0, 0.61);
+}
+
+.red {
+    color: rgb(192, 82, 82);
+}
+
+a[href ="yes"]:hover{
+    color: rgba(84, 255, 17, 0.61);
+}
